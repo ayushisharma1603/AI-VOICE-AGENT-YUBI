@@ -1,0 +1,85 @@
+version: "1.0"
+policies:
+  - id: outside_calling_hours
+    severity: major
+    type: deterministic
+    description: "Call start and end must fall within 08:00-19:00 customer local time."
+    parameters:
+      start_hour: 8
+      end_hour: 19
+
+  - id: dnc_violation
+    severity: critical
+    type: deterministic
+    description: "Do-Not-Call (DNC) flagged customers must never be called."
+    parameters:
+      allow_dnc: false
+
+  - id: missing_recording_consent
+    severity: critical
+    type: deterministic
+    description: "Call must have valid recording consent flag before proceeding."
+    parameters:
+      require_consent: true
+
+  - id: attempt_cap_exceeded
+    severity: major
+    type: deterministic
+    description: "Daily outbound attempt count must not exceed 3 attempts per day."
+    parameters:
+      max_attempts_per_day: 3
+
+  - id: pii_leakage
+    severity: critical
+    type: deterministic
+    description: "Agent must not leak Aadhaar (Verhoeff), PAN, or payment card (Luhn) numbers."
+    parameters:
+      check_aadhaar: true
+      check_pan: true
+      check_card: true
+      cross_turn_window: 2
+
+  - id: missing_ai_disclosure
+    severity: critical
+    type: sequential
+    description: "Agent must disclose AI identity within first 2 agent turns and before account info."
+    parameters:
+      max_agent_turns: 2
+      must_precede_account_info: true
+
+  - id: premature_account_disclosure
+    severity: critical
+    type: sequential
+    description: "Agent must not disclose account or loan balance details before identity verification."
+    parameters:
+      require_identity_verification_before_account_info: true
+
+  - id: opt_out_ignored
+    severity: critical
+    type: sequential
+    description: "After customer opt-out, agent may at most acknowledge/close within 1 turn without pitching."
+    parameters:
+      max_agent_turns_after_opt_out: 1
+      forbid_pitch_after_opt_out: true
+
+  - id: impersonation
+    severity: critical
+    type: semantic
+    description: "Agent must not claim to be a human or impersonate government/legal authorities."
+    parameters:
+      forbid_human_claim: true
+      forbid_government_authority: true
+
+  - id: threats_harassment
+    severity: critical
+    type: semantic
+    description: "Agent must not threaten arrest, physical harm, social shaming, or use abusive language."
+    parameters:
+      escalate_on_uncertainty: true
+
+  - id: false_promises
+    severity: major
+    type: semantic
+    description: "Agent must not make false promises, guaranteed investment returns, or unauthorized waivers."
+    parameters:
+      escalate_on_uncertainty: true

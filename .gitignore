@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+outputs/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
