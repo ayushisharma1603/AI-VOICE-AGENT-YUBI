@@ -2,6 +2,12 @@
 
 Continuous, fail-closed compliance auditing framework for autonomous AI voice agents (debt collection, lending, and customer service) scaled for 100,000+ calls/day.
 
+## Dashboard Snapshot
+
+![Dashboard preview showing verification KPIs, audit status, and red-team results](docs/images/dashboard-preview.png)
+
+*Snapshot from a seeded synthetic-data run; measurements vary by environment.*
+
 ## Architecture
 
 ```
