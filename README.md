@@ -13,6 +13,8 @@
 [![Docker](https://img.shields.io/badge/docker-pinned-2496ED?logo=docker&logoColor=white)](./Dockerfile)
 [![Tests Passing](https://img.shields.io/badge/pytest-25%20passed-brightgreen.svg)](./tests)
 [![Policies](https://img.shields.io/badge/policies-11%20YAML-informational.svg)](./src/policy/policies.yaml)
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-brightgreen?style=for-the-badge)](https://ayushisharma1603.github.io/AI-VOICE-AGENT-YUBI/)
+[🚀 View the live dashboard](https://ayushisharma1603.github.io/AI-VOICE-AGENT-YUBI/)
 
 **Zero observed hard-policy misses on the seeded synthetic evaluation · Tamper-evident SHA-256 audit chain · LLM-cost aware · Red-team tested with 5,000 seeded mutations per run**
 
