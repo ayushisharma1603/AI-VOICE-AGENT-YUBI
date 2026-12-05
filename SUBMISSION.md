@@ -1,7 +1,7 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** [Not included in public copy]
-**Institution & Roll Identifier:** [Not included in public copy]
-**GitHub Repository Link:** 
+**Candidate Name:** Ayushi Sharma
+**Institution & Roll Identifier:** VIT BHOPAL UNIVERSITY & 23BAI10569
+**GitHub Repository Link:** https://github.com/ayushisharma1603/AI-VOICE-AGENT-YUBI/blob/main/README.md
 **Target Commit Hash:** [Exact 7-to-40 character SHA]
 
 ## 1. Problem Definition
