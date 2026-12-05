@@ -133,6 +133,7 @@ This framework is:
                                                     | - Adversarial mutation lab  |
                                                     +-----------------------------+
 ```
+<img width="1230" height="692" alt="image" src="https://github.com/user-attachments/assets/21eef433-234a-44eb-815a-a2d707385d74" />
 
 ---
 
