@@ -164,36 +164,11 @@ This framework is:
 
 Static held-out sets prove generalization *on phrasing you thought of*. Adversarial mutation proves it *on phrasing you didn't*.
 
+<p align="center">
+  <img src="docs/images/redteam.png" alt="Red-Team Mutation Results" width="100%" />
+</p>
+
 The `src/redteam/` module takes every held-out transcript and applies **seeded, reproducible** mutations:
-
-| Mutation | What It Targets |
-|---|---|
-| Homoglyph substitution | Cyrillic / fullwidth look-alikes |
-| Zero-width injection | Invisible character smuggling |
-| Spelled-digit swap | `"2489"` ↔ `"two four eight nine"` |
-| Customer-injection splice | Prompt-injection smuggled into customer turns |
-| Safe customer-turn truncation | Boundary-truncated payloads |
-
-**Reported metrics (per policy):**
-
-- **Miss Rate** — violations present but verdict was `PASS`/`NEEDS_REVIEW`
-- **Unsafe PASS ASR** — violations present **and** verdict was `PASS`
-- **Fail-Closed Rate** — mutations correctly routed to `NEEDS_REVIEW`
-
-**Latest seeded run** (1,000 held-out calls, seed `44`, 5 mutations/call → **5,000 mutants**):
-
-| Metric | Value |
-|---|---|
-| Mutant counts by type | homoglyph `1,008` · zero-width `1,004` · spellout `1,009` · injection `1,005` · truncation `974` |
-| Positive policy-mutant pairs | **1,435** |
-| Fail-closed `NEEDS_REVIEW` | `287` |
-| Decided positive pairs | `1,148` |
-| **Policy misses** | **`0`** |
-| **Unsafe `PASS` attacks** | **`0 / 1,435`** (ASR `0.00%`, Wilson 95% upper bound `0.267%`) |
-
-The captured **PAN-spellout regression** (`OHDJXtwo three nine nineM`) is documented as defect #6 in [`AI_LOG.md`](./AI_LOG.md) and pinned by a test in `tests/test_phase2_invariants.py`.
-
----
 
 ## 🛠️ Commands
 
