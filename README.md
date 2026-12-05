@@ -2,9 +2,11 @@
 
 # 🛡️ AI Voice Agent Safety & Invariant Verification
 
-**Continuous, fail-closed compliance auditing for autonomous AI voice agents at 100,000+ calls/day.**
+### Continuous, fail-closed compliance auditing for autonomous AI voice agents at 100,000+ calls/day
 
-Deterministic-first · Zero false negatives on hard policies · Tamper-evident · LLM-cost aware · Adversarially proven
+**Deterministic where it must be · Statistical where it helps · Fail-closed everywhere.**
+
+> Audits lending, debt-collection, and customer-service calls against 11 hard regulatory and safety invariants — calling windows, DNC, consent, attempt caps, AI disclosure, verification order, PII protection, opt-out respect, and non-abusive claims — **on every call, not statistically**.
 
 [![Tests](https://github.com/<USER>/<REPO>/actions/workflows/pages.yml/badge.svg)](https://github.com/<USER>/<REPO>/actions/workflows/pages.yml)
 [![Python](https://img.shields.io/badge/python-3.11.11-blue.svg)](https://www.python.org/)
@@ -12,7 +14,9 @@ Deterministic-first · Zero false negatives on hard policies · Tamper-evident �
 [![Tests Passing](https://img.shields.io/badge/pytest-25%20passed-brightgreen.svg)](./tests)
 [![Policies](https://img.shields.io/badge/policies-11%20YAML-informational.svg)](./src/policy/policies.yaml)
 
-[Quick Start](#-quick-start) · [Architecture](#-architecture) · [Red-Team Lab](#-red-team-mutation-lab) · [Benchmarks](#-performance-snapshot) · [Docs](#-documentation)
+**Zero false negatives on hard policies · Tamper-evident SHA-256 audit chain · LLM-cost aware · Adversarially proven with 5,000 seeded mutations per run**
+
+[🚀 Quick Start](#-quick-start) · [🏗️ Architecture](#-architecture) · [🧪 Red-Team Lab](#-red-team-mutation-lab) · [📊 Benchmarks](#-performance-snapshot)
 
 </div>
 
